@@ -1,0 +1,188 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 14,
+  "PASS": 13,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 1,
+  "verifiers_run_ok": 13,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ksr1-real-code-repair-process-2026-12-01",
+   "seal": "OMEGA-000001575",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ksr_1_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+   "seal": "OMEGA-000001576",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ksr_2_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+   "seal": "OMEGA-000001580",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ksr_3_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+   "seal": "OMEGA-000001581",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_ksr_4_offline.py",
+   "tail": "19/19 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+   "seal": "OMEGA-000001584",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_ksr5_offline.py",
+   "tail": "16/16 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+   "seal": "OMEGA-000001585",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_ksr5b_offline.py",
+   "tail": "17/18 checks passed",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "seconds": 0.28
+  },
+  {
+   "bundle": "ksr7x-credit-assignment-2026-12-01",
+   "seal": "OMEGA-000001590",
+   "listing": "MANIFEST.json",
+   "files_verified": 33,
+   "verifier": "verify_ksr7_offline.py",
+   "tail": "KSR-7 offline verification: 45/45 checks",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.27
+  },
+  {
+   "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+   "seal": "OMEGA-000001601",
+   "listing": "MANIFEST.json",
+   "files_verified": 24,
+   "verifier": "verify_ksr8_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+   "seal": "OMEGA-000001599",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ksr9d_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "ksr9e-reuse-generation-2026-12-01",
+   "seal": "OMEGA-000001605",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_ksr9e_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "ksr9f-shift-boundary-2026-12-01",
+   "seal": "OMEGA-000001609",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_ksr9f_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.08
+  },
+  {
+   "bundle": "ksr9g-calibrated-transfer-2026-12-01",
+   "seal": "OMEGA-000001611",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_ksr9g_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "ksr9h-powered-calibration-2026-12-01",
+   "seal": "OMEGA-000001612",
+   "listing": "MANIFEST.json",
+   "files_verified": 5,
+   "verifier": "verify_ksr9h_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "ksr9i-mismatch-control-2026-12-01",
+   "seal": "OMEGA-000001614",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_ksr9i_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  }
+ ]
+}
